@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-03T13:03:55.844Z",
-  "expiresAt": "2026-12-04T03:03:55.844Z",
+  "generatedAt": "2026-12-04T11:24:33.580Z",
+  "expiresAt": "2026-12-05T01:24:33.580Z",
   "schedule": "每日07:00 / 19:00；A股工作日15:50收盘补采（北京时间）",
   "strategy": "顺势突破 + 独立长期价值情景 + 有日期的研报样本与价格盈利门槛。研报不是全市场一致预期，模型假设不是市场共识；未经回测，评分不是胜率。",
   "markets": [
@@ -11,8 +11,8 @@
       "state": "防守观察",
       "reason": "基准低于60日均线，优先控制已有敞口。",
       "allowLong": false,
-      "quoteDate": "2026-12-03",
-      "return20d": -1.5494636471990564
+      "quoteDate": "2026-12-04",
+      "return20d": -1.066925315227929
     },
     {
       "market": "US",
@@ -20,8 +20,8 @@
       "state": "防守观察",
       "reason": "基准低于60日均线，优先控制已有敞口。",
       "allowLong": false,
-      "quoteDate": "2026-12-02",
-      "return20d": -2.0534234771657722
+      "quoteDate": "2026-12-03",
+      "return20d": -3.6032393943740915
     },
     {
       "market": "CRYPTO",
@@ -29,8 +29,8 @@
       "state": "防守观察",
       "reason": "基准低于60日均线，优先控制已有敞口。",
       "allowLong": false,
-      "quoteDate": "2026-12-02",
-      "return20d": -17.52752588860901
+      "quoteDate": "2026-12-03",
+      "return20d": -22.632022718622824
     }
   ],
   "candidates": [
@@ -47,23 +47,19 @@
       "decimals": 3,
       "currency": "CNY",
       "ok": true,
-      "quoteDate": "2026-12-03",
-      "price": 4.13,
-      "changePct": -0.5059021922428353,
-      "return5d": 4.319272543571606,
-      "return20d": -1.5494636471990564,
-      "ma20": 4.086900000000002,
-      "ma60": 4.279233333333333,
-      "atr": 0.06737984060413564,
-      "high20": 4.216,
+      "quoteDate": "2026-12-04",
+      "price": 4.08,
+      "changePct": -1.1867280213126552,
+      "return5d": -1.970206631427196,
+      "return20d": -1.066925315227929,
+      "ma20": 4.084650000000001,
+      "ma60": 4.270199999999999,
+      "atr": 0.0682155137285922,
+      "high20": 4.195,
       "low10": 3.952,
-      "volumeRatio": 0.3271904126816723,
+      "volumeRatio": 2.2120535963711436,
       "bars": 121,
       "sparkline": [
-        {
-          "date": "2026-10-23",
-          "close": 4.178
-        },
         {
           "date": "2026-10-26",
           "close": 4.179
@@ -178,57 +174,50 @@
         },
         {
           "date": "2026-12-03",
-          "close": 4.13
+          "close": 4.129
+        },
+        {
+          "date": "2026-12-04",
+          "close": 4.08
         }
       ],
       "referenceClose": null,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510300,day,,,120,qfq",
-      "fetchedAt": "2026-12-03T13:03:49.933Z",
+      "fetchedAt": "2026-12-04T11:24:30.262Z",
       "dependencies": [
         {
           "market": "CN",
-          "quoteDate": "2026-12-03",
+          "quoteDate": "2026-12-04",
           "ok": true
         }
       ],
       "status": "avoid",
       "plan": null,
-      "score": 25,
+      "score": 40,
       "reasons": [
-        "20日涨幅 -1.55%，相对基准 +0.00 个百分点",
-        "收盘 4.130 / MA20 4.087 / MA60 4.279",
-        "完整日成交量 / 前20日均量 0.33倍"
+        "20日涨幅 -1.07%，相对基准 +0.00 个百分点",
+        "收盘 4.080 / MA20 4.085 / MA60 4.270",
+        "完整日成交量 / 前20日均量 2.21倍"
       ],
       "blockers": [
         "标的尚未形成收盘价 > MA20 > MA60",
         "市场基准趋势未确认",
-        "成交量尚未达到前20日均量的1.2倍",
         "尚未收盘突破前20日高点"
       ],
       "relativeStrength": 0,
       "valuation": {
         "kind": "fund",
-        "status": "ok",
-        "label": "净值偏离参考，非长期价值",
-        "checkedAt": "2026-12-03T13:03:50.349Z",
-        "metrics": [
-          {
-            "name": "NAV as of",
-            "value": 4.1366,
-            "date": "2026-12-03"
-          }
-        ],
-        "reason": "ETF长期价值取决于底层盈利、增长与现金流；净值折价只描述交易价格偏离，不能证明底层资产便宜。",
-        "source": "东方财富基金净值 / 腾讯未复权收盘",
-        "sourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=510300&pageIndex=1&pageSize=5",
-        "navPremium": -0.18372576512111216,
-        "expiresAt": "2026-12-07T00:00:00.000Z"
+        "status": "unavailable",
+        "label": "底层长期估值未覆盖",
+        "checkedAt": "2026-12-04T11:24:30.803Z",
+        "metrics": [],
+        "reason": "ETF长期价值取决于底层盈利、增长与现金流；净值折价只描述交易价格偏离，不能证明底层资产便宜。"
       },
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-03T13:03:55.844Z",
+        "checkedAt": "2026-12-04T11:24:33.580Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     },
@@ -245,23 +234,19 @@
       "decimals": 3,
       "currency": "CNY",
       "ok": true,
-      "quoteDate": "2026-12-03",
-      "price": 2.48,
-      "changePct": -0.8000000000000007,
-      "return5d": 11.86287776274244,
-      "return20d": -4.024767801857587,
-      "ma20": 2.4011999999999993,
-      "ma60": 2.8015999999999996,
-      "atr": 0.10287028500695841,
-      "high20": 2.644,
+      "quoteDate": "2026-12-04",
+      "price": 2.37,
+      "changePct": -4.396934247680518,
+      "return5d": -4.087414002428169,
+      "return20d": -4.435483870967738,
+      "ma20": 2.39565,
+      "ma60": 2.7855833333333333,
+      "atr": 0.10617063566171828,
+      "high20": 2.638,
       "low10": 2.17,
-      "volumeRatio": 0.727716857639995,
+      "volumeRatio": 1.4106565030156824,
       "bars": 121,
       "sparkline": [
-        {
-          "date": "2026-10-23",
-          "close": 2.702
-        },
         {
           "date": "2026-10-26",
           "close": 2.651
@@ -376,58 +361,51 @@
         },
         {
           "date": "2026-12-03",
-          "close": 2.48
+          "close": 2.479
+        },
+        {
+          "date": "2026-12-04",
+          "close": 2.37
         }
       ],
       "referenceClose": null,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159915,day,,,120,qfq",
-      "fetchedAt": "2026-12-03T13:03:49.929Z",
+      "fetchedAt": "2026-12-04T11:24:30.259Z",
       "dependencies": [
         {
           "market": "CN",
-          "quoteDate": "2026-12-03",
+          "quoteDate": "2026-12-04",
           "ok": true
         }
       ],
       "status": "avoid",
       "plan": null,
-      "score": 10,
+      "score": 25,
       "reasons": [
-        "20日涨幅 -4.02%，相对基准 -2.48 个百分点",
-        "收盘 2.480 / MA20 2.401 / MA60 2.802",
-        "完整日成交量 / 前20日均量 0.73倍"
+        "20日涨幅 -4.44%，相对基准 -3.37 个百分点",
+        "收盘 2.370 / MA20 2.396 / MA60 2.786",
+        "完整日成交量 / 前20日均量 1.41倍"
       ],
       "blockers": [
         "标的尚未形成收盘价 > MA20 > MA60",
         "市场基准趋势未确认",
         "20日表现落后于基准",
-        "成交量尚未达到前20日均量的1.2倍",
         "尚未收盘突破前20日高点"
       ],
-      "relativeStrength": -2.475304154658531,
+      "relativeStrength": -3.3685585557398094,
       "valuation": {
         "kind": "fund",
-        "status": "ok",
-        "label": "净值偏离参考，非长期价值",
-        "checkedAt": "2026-12-03T13:03:50.350Z",
-        "metrics": [
-          {
-            "name": "NAV as of",
-            "value": 2.4813,
-            "date": "2026-12-03"
-          }
-        ],
-        "reason": "ETF长期价值取决于底层盈利、增长与现金流；净值折价只描述交易价格偏离，不能证明底层资产便宜。",
-        "source": "东方财富基金净值 / 腾讯未复权收盘",
-        "sourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=159915&pageIndex=1&pageSize=5",
-        "navPremium": -0.09269334622979963,
-        "expiresAt": "2026-12-07T00:00:00.000Z"
+        "status": "unavailable",
+        "label": "底层长期估值未覆盖",
+        "checkedAt": "2026-12-04T11:24:30.804Z",
+        "metrics": [],
+        "reason": "ETF长期价值取决于底层盈利、增长与现金流；净值折价只描述交易价格偏离，不能证明底层资产便宜。"
       },
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-03T13:03:55.844Z",
+        "checkedAt": "2026-12-04T11:24:33.580Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     },
@@ -444,23 +422,19 @@
       "decimals": 3,
       "currency": "CNY",
       "ok": true,
-      "quoteDate": "2026-12-03",
-      "price": 0.84,
-      "changePct": -1.5240328253223967,
-      "return5d": 20.68965517241379,
-      "return20d": 5.1314142678347885,
-      "ma20": 0.7801499999999999,
-      "ma60": 0.8607999999999998,
-      "atr": 0.04167892961059984,
+      "quoteDate": "2026-12-04",
+      "price": 0.82,
+      "changePct": -2.497027348394776,
+      "return5d": 7.049608355091386,
+      "return20d": 5.806451612903207,
+      "ma20": 0.78245,
+      "ma60": 0.8577499999999999,
+      "atr": 0.04234007319029669,
       "high20": 0.865,
       "low10": 0.688,
-      "volumeRatio": 0.6252064060997039,
+      "volumeRatio": 1.1069578475354382,
       "bars": 121,
       "sparkline": [
-        {
-          "date": "2026-10-23",
-          "close": 0.836
-        },
         {
           "date": "2026-10-26",
           "close": 0.801
@@ -575,17 +549,21 @@
         },
         {
           "date": "2026-12-03",
-          "close": 0.84
+          "close": 0.841
+        },
+        {
+          "date": "2026-12-04",
+          "close": 0.82
         }
       ],
       "referenceClose": null,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512480,day,,,120,qfq",
-      "fetchedAt": "2026-12-03T13:03:49.967Z",
+      "fetchedAt": "2026-12-04T11:24:30.396Z",
       "dependencies": [
         {
           "market": "CN",
-          "quoteDate": "2026-12-03",
+          "quoteDate": "2026-12-04",
           "ok": true
         }
       ],
@@ -593,9 +571,9 @@
       "plan": null,
       "score": 25,
       "reasons": [
-        "20日涨幅 5.13%，相对基准 +6.68 个百分点",
-        "收盘 0.840 / MA20 0.780 / MA60 0.861",
-        "完整日成交量 / 前20日均量 0.63倍"
+        "20日涨幅 5.81%，相对基准 +6.87 个百分点",
+        "收盘 0.820 / MA20 0.782 / MA60 0.858",
+        "完整日成交量 / 前20日均量 1.11倍"
       ],
       "blockers": [
         "标的尚未形成收盘价 > MA20 > MA60",
@@ -603,29 +581,19 @@
         "成交量尚未达到前20日均量的1.2倍",
         "尚未收盘突破前20日高点"
       ],
-      "relativeStrength": 6.680877915033845,
+      "relativeStrength": 6.873376928131137,
       "valuation": {
         "kind": "fund",
-        "status": "ok",
-        "label": "净值偏离参考，非长期价值",
-        "checkedAt": "2026-12-03T13:03:50.350Z",
-        "metrics": [
-          {
-            "name": "NAV as of",
-            "value": 0.8425,
-            "date": "2026-12-03"
-          }
-        ],
-        "reason": "ETF长期价值取决于底层盈利、增长与现金流；净值折价只描述交易价格偏离，不能证明底层资产便宜。",
-        "source": "东方财富基金净值 / 腾讯未复权收盘",
-        "sourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=512480&pageIndex=1&pageSize=5",
-        "navPremium": -0.17804154302670794,
-        "expiresAt": "2026-12-07T00:00:00.000Z"
+        "status": "unavailable",
+        "label": "底层长期估值未覆盖",
+        "checkedAt": "2026-12-04T11:24:30.805Z",
+        "metrics": [],
+        "reason": "ETF长期价值取决于底层盈利、增长与现金流；净值折价只描述交易价格偏离，不能证明底层资产便宜。"
       },
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-03T13:03:55.844Z",
+        "checkedAt": "2026-12-04T11:24:33.580Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     },
@@ -642,23 +610,19 @@
       "decimals": 3,
       "currency": "CNY",
       "ok": true,
-      "quoteDate": "2026-12-03",
-      "price": 3.38,
-      "changePct": -0.32438808611029435,
-      "return5d": -0.792486058115649,
-      "return20d": 0.9557945041815952,
-      "ma20": 3.3933999999999997,
-      "ma60": 3.399716666666666,
-      "atr": 0.046100767908854104,
+      "quoteDate": "2026-12-04",
+      "price": 3.37,
+      "changePct": -0.26635099141757435,
+      "return5d": -0.7363770250368162,
+      "return20d": -0.029664787896765965,
+      "ma20": 3.3933,
+      "ma60": 3.3985999999999996,
+      "atr": 0.04423698308669285,
       "high20": 3.446,
       "low10": 3.352,
-      "volumeRatio": 0.5021992061821846,
+      "volumeRatio": 0.76261439253304,
       "bars": 121,
       "sparkline": [
-        {
-          "date": "2026-10-23",
-          "close": 3.31
-        },
         {
           "date": "2026-10-26",
           "close": 3.357
@@ -773,17 +737,21 @@
         },
         {
           "date": "2026-12-03",
-          "close": 3.38
+          "close": 3.379
+        },
+        {
+          "date": "2026-12-04",
+          "close": 3.37
         }
       ],
       "referenceClose": null,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510880,day,,,120,qfq",
-      "fetchedAt": "2026-12-03T13:03:49.965Z",
+      "fetchedAt": "2026-12-04T11:24:30.393Z",
       "dependencies": [
         {
           "market": "CN",
-          "quoteDate": "2026-12-03",
+          "quoteDate": "2026-12-04",
           "ok": true
         }
       ],
@@ -791,39 +759,30 @@
       "plan": null,
       "score": 25,
       "reasons": [
-        "20日涨幅 0.96%，相对基准 +2.51 个百分点",
-        "收盘 3.380 / MA20 3.393 / MA60 3.400",
-        "完整日成交量 / 前20日均量 0.50倍"
+        "20日涨幅 -0.03%，相对基准 +1.04 个百分点",
+        "收盘 3.370 / MA20 3.393 / MA60 3.399",
+        "完整日成交量 / 前20日均量 0.76倍"
       ],
       "blockers": [
         "标的尚未形成收盘价 > MA20 > MA60",
         "市场基准趋势未确认",
         "成交量尚未达到前20日均量的1.2倍",
-        "尚未收盘突破前20日高点"
+        "尚未收盘突破前20日高点",
+        "扣除估算成本后风险收益比不足"
       ],
-      "relativeStrength": 2.5052581513806516,
+      "relativeStrength": 1.037260527331163,
       "valuation": {
         "kind": "fund",
-        "status": "ok",
-        "label": "净值偏离参考，非长期价值",
-        "checkedAt": "2026-12-03T13:03:50.351Z",
-        "metrics": [
-          {
-            "name": "NAV as of",
-            "value": 3.3815,
-            "date": "2026-12-03"
-          }
-        ],
-        "reason": "ETF长期价值取决于底层盈利、增长与现金流；净值折价只描述交易价格偏离，不能证明底层资产便宜。",
-        "source": "东方财富基金净值 / 腾讯未复权收盘",
-        "sourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=510880&pageIndex=1&pageSize=5",
-        "navPremium": -0.07393168712109821,
-        "expiresAt": "2026-12-07T00:00:00.000Z"
+        "status": "unavailable",
+        "label": "底层长期估值未覆盖",
+        "checkedAt": "2026-12-04T11:24:30.805Z",
+        "metrics": [],
+        "reason": "ETF长期价值取决于底层盈利、增长与现金流；净值折价只描述交易价格偏离，不能证明底层资产便宜。"
       },
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-03T13:03:55.844Z",
+        "checkedAt": "2026-12-04T11:24:33.580Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     },
@@ -840,23 +799,19 @@
       "decimals": 2,
       "currency": "CNY",
       "ok": true,
-      "quoteDate": "2026-12-03",
-      "price": 24.7,
-      "changePct": 1.8136850783182057,
-      "return5d": 4.0000000000000036,
-      "return20d": -16.214382632293077,
-      "ma20": 25.380999999999997,
-      "ma60": 28.65566666666667,
-      "atr": 1.0628670219255043,
-      "high20": 29.95,
-      "low10": 22.56,
-      "volumeRatio": 0.740185791097488,
+      "quoteDate": "2026-12-04",
+      "price": 24.05,
+      "changePct": -2.631578947368418,
+      "return5d": -3.2193158953722323,
+      "return20d": -14.957567185289955,
+      "ma20": 25.1695,
+      "ma60": 28.501333333333335,
+      "atr": 1.0783827304386022,
+      "high20": 29.06,
+      "low10": 22.62,
+      "volumeRatio": 0.9611589835504695,
       "bars": 121,
       "sparkline": [
-        {
-          "date": "2026-10-23",
-          "close": 28.79
-        },
         {
           "date": "2026-10-26",
           "close": 27.47
@@ -972,16 +927,20 @@
         {
           "date": "2026-12-03",
           "close": 24.7
+        },
+        {
+          "date": "2026-12-04",
+          "close": 24.05
         }
       ],
       "referenceClose": null,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601899,day,,,120,qfq",
-      "fetchedAt": "2026-12-03T13:03:49.996Z",
+      "fetchedAt": "2026-12-04T11:24:30.423Z",
       "dependencies": [
         {
           "market": "CN",
-          "quoteDate": "2026-12-03",
+          "quoteDate": "2026-12-04",
           "ok": true
         }
       ],
@@ -989,9 +948,9 @@
       "plan": null,
       "score": 10,
       "reasons": [
-        "20日涨幅 -16.21%，相对基准 -14.66 个百分点",
-        "收盘 24.70 / MA20 25.38 / MA60 28.66",
-        "完整日成交量 / 前20日均量 0.74倍"
+        "20日涨幅 -14.96%，相对基准 -13.89 个百分点",
+        "收盘 24.05 / MA20 25.17 / MA60 28.50",
+        "完整日成交量 / 前20日均量 0.96倍"
       ],
       "blockers": [
         "标的尚未形成收盘价 > MA20 > MA60",
@@ -1000,12 +959,12 @@
         "成交量尚未达到前20日均量的1.2倍",
         "尚未收盘突破前20日高点"
       ],
-      "relativeStrength": -14.66491898509402,
+      "relativeStrength": -13.890641870062026,
       "valuation": {
         "kind": "earnings",
         "status": "ok",
         "label": "高于基准情景",
-        "checkedAt": "2026-12-03T13:03:55.335Z",
+        "checkedAt": "2026-12-04T11:24:31.894Z",
         "input": {
           "reportDate": "2026-09-30",
           "publishedAt": "2026-10-24",
@@ -1038,8 +997,8 @@
             }
           ],
           "basis": "摊薄EPS：最新年报+本年累计-上年同期；基准盈利取TTM和最新年报较低值。经营现金流/每股收益为近似质量检查，不等于股东自由现金流。",
-          "referencePrice": 24.7,
-          "priceDate": "2026-12-03",
+          "referencePrice": 24.05,
+          "priceDate": "2026-12-04",
           "source": "东方财富财报汇总 / 腾讯未复权收盘",
           "sourceUrl": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FINANCE_MAINFINADATA&columns=ALL&filter=%28SECUCODE%3D%22601899.SH%22%29&pageSize=20&sortColumns=REPORT_DATE&sortTypes=-1",
           "priceSourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601899,day,,,120,bfq"
@@ -1101,12 +1060,12 @@
             "value": 34.38
           }
         ],
-        "margin": -67.2513,
-        "upside": -40.2097,
+        "margin": -62.8499,
+        "upside": -38.5938,
         "state": "premium",
         "safetyPrice": 11.8146,
-        "pe": 9.4275,
-        "impliedGrowth": 15.2676,
+        "pe": 9.1794,
+        "impliedGrowth": 14.6544,
         "qualityFlags": [],
         "confidence": "假设敏感 / 盈利代理，非完整现金流估值",
         "reason": "矿价、成本和资本开支可能使周期高点利润不可持续。"
@@ -1114,7 +1073,7 @@
       "expectation": {
         "status": "ok",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-03T13:03:55.844Z",
+        "checkedAt": "2026-12-04T11:24:33.580Z",
         "expiresAt": "2026-12-10T16:00:00.000Z",
         "fiscalYear": 2027,
         "currency": "CNY",
@@ -1193,23 +1152,19 @@
       "decimals": 2,
       "currency": "CNY",
       "ok": true,
-      "quoteDate": "2026-12-03",
-      "price": 31,
-      "changePct": 0.19392372333548735,
-      "return5d": -2.515723270440251,
-      "return20d": 5.874316939890711,
-      "ma20": 30.744,
-      "ma60": 29.54083333333334,
-      "atr": 0.5604985872110315,
+      "quoteDate": "2026-12-04",
+      "price": 31.15,
+      "changePct": 0.4838709677419395,
+      "return5d": -0.22421524663677195,
+      "return20d": 4.145770645269131,
+      "ma20": 30.806,
+      "ma60": 29.586000000000006,
+      "atr": 0.5590371910126897,
       "high20": 32.25,
-      "low10": 30.7,
-      "volumeRatio": 0.6682242944417821,
+      "low10": 30.66,
+      "volumeRatio": 1.060710028200921,
       "bars": 121,
       "sparkline": [
-        {
-          "date": "2026-10-23",
-          "close": 29.45
-        },
         {
           "date": "2026-10-26",
           "close": 29.86
@@ -1325,16 +1280,20 @@
         {
           "date": "2026-12-03",
           "close": 31
+        },
+        {
+          "date": "2026-12-04",
+          "close": 31.15
         }
       ],
       "referenceClose": null,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600900,day,,,120,qfq",
-      "fetchedAt": "2026-12-03T13:03:49.997Z",
+      "fetchedAt": "2026-12-04T11:24:30.508Z",
       "dependencies": [
         {
           "market": "CN",
-          "quoteDate": "2026-12-03",
+          "quoteDate": "2026-12-04",
           "ok": true
         }
       ],
@@ -1342,21 +1301,21 @@
       "plan": null,
       "score": 55,
       "reasons": [
-        "20日涨幅 5.87%，相对基准 +7.42 个百分点",
-        "收盘 31.00 / MA20 30.74 / MA60 29.54",
-        "完整日成交量 / 前20日均量 0.67倍"
+        "20日涨幅 4.15%，相对基准 +5.21 个百分点",
+        "收盘 31.15 / MA20 30.81 / MA60 29.59",
+        "完整日成交量 / 前20日均量 1.06倍"
       ],
       "blockers": [
         "市场基准趋势未确认",
         "成交量尚未达到前20日均量的1.2倍",
         "尚未收盘突破前20日高点"
       ],
-      "relativeStrength": 7.423780587089768,
+      "relativeStrength": 5.21269596049706,
       "valuation": {
         "kind": "earnings",
         "status": "ok",
         "label": "高于乐观情景",
-        "checkedAt": "2026-12-03T13:03:55.336Z",
+        "checkedAt": "2026-12-04T11:24:31.893Z",
         "input": {
           "reportDate": "2026-09-30",
           "publishedAt": "2026-10-31",
@@ -1389,8 +1348,8 @@
             }
           ],
           "basis": "摊薄EPS：最新年报+本年累计-上年同期；基准盈利取TTM和最新年报较低值。经营现金流/每股收益为近似质量检查，不等于股东自由现金流。",
-          "referencePrice": 31,
-          "priceDate": "2026-12-03",
+          "referencePrice": 31.15,
+          "priceDate": "2026-12-04",
           "source": "东方财富财报汇总 / 腾讯未复权收盘",
           "sourceUrl": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FINANCE_MAINFINADATA&columns=ALL&filter=%28SECUCODE%3D%22600900.SH%22%29&pageSize=20&sortColumns=REPORT_DATE&sortTypes=-1",
           "priceSourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600900,day,,,120,bfq"
@@ -1452,12 +1411,12 @@
             "value": 27.8221
           }
         ],
-        "margin": -54.1437,
-        "upside": -35.1255,
+        "margin": -54.8896,
+        "upside": -35.4379,
         "state": "expensive",
         "safetyPrice": 16.0889,
-        "pe": 23.2279,
-        "impliedGrowth": 12.3111,
+        "pe": 23.3403,
+        "impliedGrowth": 12.4196,
         "qualityFlags": [],
         "confidence": "假设敏感 / 盈利代理，非完整现金流估值",
         "reason": "来水、电价、负债和利率变化影响利润；本模型不计期间分红，会低估分红贡献。"
@@ -1465,7 +1424,7 @@
       "expectation": {
         "status": "ok",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-03T13:03:55.844Z",
+        "checkedAt": "2026-12-04T11:24:33.580Z",
         "expiresAt": "2026-12-15T16:00:00.000Z",
         "fiscalYear": 2027,
         "currency": "CNY",
@@ -1544,23 +1503,19 @@
       "decimals": 2,
       "currency": "CNY",
       "ok": true,
-      "quoteDate": "2026-12-03",
-      "price": 484.13,
-      "changePct": -2.1188411071349167,
-      "return5d": 12.541261797387126,
-      "return20d": -1.8648774653882816,
-      "ma20": 454.16349999999994,
-      "ma60": 649.9544333333336,
-      "atr": 43.776132909354935,
+      "quoteDate": "2026-12-04",
+      "price": 440,
+      "changePct": -9.115320265218019,
+      "return5d": -14.753463140559909,
+      "return20d": -1.7857142857142905,
+      "ma20": 453.7634999999999,
+      "ma60": 643.7576666666668,
+      "atr": 45.04711626827451,
       "high20": 567.89,
-      "low10": 385.13,
-      "volumeRatio": 0.5958649422820017,
+      "low10": 388.28,
+      "volumeRatio": 1.0734284919461494,
       "bars": 121,
       "sparkline": [
-        {
-          "date": "2026-10-23",
-          "close": 612.63
-        },
         {
           "date": "2026-10-26",
           "close": 594.5
@@ -1676,16 +1631,20 @@
         {
           "date": "2026-12-03",
           "close": 484.13
+        },
+        {
+          "date": "2026-12-04",
+          "close": 440
         }
       ],
       "referenceClose": null,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz300308,day,,,120,qfq",
-      "fetchedAt": "2026-12-03T13:03:49.995Z",
+      "fetchedAt": "2026-12-04T11:24:30.483Z",
       "dependencies": [
         {
           "market": "CN",
-          "quoteDate": "2026-12-03",
+          "quoteDate": "2026-12-04",
           "ok": true
         }
       ],
@@ -1693,9 +1652,9 @@
       "plan": null,
       "score": 10,
       "reasons": [
-        "20日涨幅 -1.86%，相对基准 -0.32 个百分点",
-        "收盘 484.13 / MA20 454.16 / MA60 649.95",
-        "完整日成交量 / 前20日均量 0.60倍"
+        "20日涨幅 -1.79%，相对基准 -0.72 个百分点",
+        "收盘 440.00 / MA20 453.76 / MA60 643.76",
+        "完整日成交量 / 前20日均量 1.07倍"
       ],
       "blockers": [
         "标的尚未形成收盘价 > MA20 > MA60",
@@ -1704,12 +1663,12 @@
         "成交量尚未达到前20日均量的1.2倍",
         "尚未收盘突破前20日高点"
       ],
-      "relativeStrength": -0.3154138181892252,
+      "relativeStrength": -0.7187889704863615,
       "valuation": {
         "kind": "earnings",
         "status": "ok",
         "label": "高于基准情景",
-        "checkedAt": "2026-12-03T13:03:55.481Z",
+        "checkedAt": "2026-12-04T11:24:31.895Z",
         "input": {
           "reportDate": "2026-09-30",
           "publishedAt": "2026-10-30",
@@ -1742,8 +1701,8 @@
             }
           ],
           "basis": "摊薄EPS：最新年报+本年累计-上年同期；基准盈利取TTM和最新年报较低值。经营现金流/每股收益为近似质量检查，不等于股东自由现金流。",
-          "referencePrice": 484.13,
-          "priceDate": "2026-12-03",
+          "referencePrice": 440,
+          "priceDate": "2026-12-04",
           "source": "东方财富财报汇总 / 腾讯未复权收盘",
           "sourceUrl": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FINANCE_MAINFINADATA&columns=ALL&filter=%28SECUCODE%3D%22300308.SZ%22%29&pageSize=20&sortColumns=REPORT_DATE&sortTypes=-1",
           "priceSourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz300308,day,,,120,bfq"
@@ -1805,12 +1764,12 @@
             "value": 521.4407
           }
         ],
-        "margin": -99.4356,
-        "upside": -49.8585,
+        "margin": -81.2564,
+        "upside": -44.8295,
         "state": "premium",
         "safetyPrice": 194.2,
-        "pe": 21.095,
-        "impliedGrowth": 28.5815,
+        "pe": 19.1721,
+        "impliedGrowth": 26.1469,
         "qualityFlags": [
           "经营现金流/归母利润低于0.8，盈利兑现需复核"
         ],
@@ -1820,7 +1779,7 @@
       "expectation": {
         "status": "ok",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-03T13:03:55.844Z",
+        "checkedAt": "2026-12-04T11:24:33.580Z",
         "expiresAt": "2026-12-13T16:00:00.000Z",
         "fiscalYear": 2027,
         "currency": "CNY",
@@ -1945,23 +1904,19 @@
       "decimals": 2,
       "currency": "CNY",
       "ok": true,
-      "quoteDate": "2026-12-03",
-      "price": 89.09,
-      "changePct": 0.011225864391573026,
-      "return5d": 22.84886927744072,
-      "return20d": -0.011223344556665626,
-      "ma20": 79.7325,
-      "ma60": 125.71100000000004,
-      "atr": 6.839550993362565,
+      "quoteDate": "2026-12-04",
+      "price": 80.58,
+      "changePct": -9.55213828712539,
+      "return5d": 1.0154193305754067,
+      "return20d": 0.4863449307893841,
+      "ma20": 79.752,
+      "ma60": 124.06800000000004,
+      "atr": 7.216759266973507,
       "high20": 100.86,
       "low10": 66.04,
-      "volumeRatio": 0.7830939487141801,
+      "volumeRatio": 1.2302638091232065,
       "bars": 121,
       "sparkline": [
-        {
-          "date": "2026-10-23",
-          "close": 114.22
-        },
         {
           "date": "2026-10-26",
           "close": 105.43
@@ -2077,39 +2032,42 @@
         {
           "date": "2026-12-03",
           "close": 89.09
+        },
+        {
+          "date": "2026-12-04",
+          "close": 80.58
         }
       ],
       "referenceClose": null,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002384,day,,,120,qfq",
-      "fetchedAt": "2026-12-03T13:03:49.991Z",
+      "fetchedAt": "2026-12-04T11:24:30.485Z",
       "dependencies": [
         {
           "market": "CN",
-          "quoteDate": "2026-12-03",
+          "quoteDate": "2026-12-04",
           "ok": true
         }
       ],
       "status": "avoid",
       "plan": null,
-      "score": 25,
+      "score": 40,
       "reasons": [
-        "20日涨幅 -0.01%，相对基准 +1.54 个百分点",
-        "收盘 89.09 / MA20 79.73 / MA60 125.71",
-        "完整日成交量 / 前20日均量 0.78倍"
+        "20日涨幅 0.49%，相对基准 +1.55 个百分点",
+        "收盘 80.58 / MA20 79.75 / MA60 124.07",
+        "完整日成交量 / 前20日均量 1.23倍"
       ],
       "blockers": [
         "标的尚未形成收盘价 > MA20 > MA60",
         "市场基准趋势未确认",
-        "成交量尚未达到前20日均量的1.2倍",
         "尚未收盘突破前20日高点"
       ],
-      "relativeStrength": 1.5382403026423908,
+      "relativeStrength": 1.5532702460173131,
       "valuation": {
         "kind": "earnings",
         "status": "ok",
         "label": "高于乐观情景",
-        "checkedAt": "2026-12-03T13:03:55.338Z",
+        "checkedAt": "2026-12-04T11:24:31.894Z",
         "input": {
           "reportDate": "2026-09-30",
           "publishedAt": "2026-10-31",
@@ -2142,8 +2100,8 @@
             }
           ],
           "basis": "摊薄EPS：最新年报+本年累计-上年同期；基准盈利取TTM和最新年报较低值。经营现金流/每股收益为近似质量检查，不等于股东自由现金流。",
-          "referencePrice": 89.09,
-          "priceDate": "2026-12-03",
+          "referencePrice": 80.58,
+          "priceDate": "2026-12-04",
           "source": "东方财富财报汇总 / 腾讯未复权收盘",
           "sourceUrl": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FINANCE_MAINFINADATA&columns=ALL&filter=%28SECUCODE%3D%22002384.SZ%22%29&pageSize=20&sortColumns=REPORT_DATE&sortTypes=-1",
           "priceSourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002384,day,,,120,bfq"
@@ -2205,12 +2163,12 @@
             "value": 26.8508
           }
         ],
-        "margin": -546.6481,
-        "upside": -84.5356,
+        "margin": -484.8794,
+        "upside": -82.9025,
         "state": "expensive",
         "safetyPrice": 11.0218,
-        "pe": 29.896,
-        "impliedGrowth": 56.8763,
+        "pe": 27.0403,
+        "impliedGrowth": 53.7577,
         "qualityFlags": [],
         "confidence": "假设敏感 / 盈利代理，非完整现金流估值",
         "reason": "客户订单、资本开支和营运资金会使会计盈利与可分配现金偏离。"
@@ -2218,7 +2176,7 @@
       "expectation": {
         "status": "ok",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-03T13:03:55.844Z",
+        "checkedAt": "2026-12-04T11:24:33.580Z",
         "expiresAt": "2026-12-16T16:00:00.000Z",
         "fiscalYear": 2027,
         "currency": "CNY",
@@ -2264,23 +2222,19 @@
       "decimals": 2,
       "currency": "USD",
       "ok": true,
-      "quoteDate": "2026-12-02",
-      "price": 738.86,
-      "changePct": -0.025708680062230815,
-      "return5d": 2.793622527059747,
-      "return20d": -2.0534234771657722,
-      "ma20": 735.71,
-      "ma60": 756.2854999999998,
-      "atr": 13.559512861970077,
+      "quoteDate": "2026-12-03",
+      "price": 739.18,
+      "changePct": 0.04330996399859455,
+      "return5d": 3.13659829775359,
+      "return20d": -3.6032393943740915,
+      "ma20": 734.3285,
+      "ma60": 755.9303333333332,
+      "atr": 13.145129401729136,
       "high20": 775.64,
       "low10": 686.75,
-      "volumeRatio": 0.5409492331080223,
+      "volumeRatio": 0.5759618108022263,
       "bars": 120,
       "sparkline": [
-        {
-          "date": "2026-10-21",
-          "close": 773.09
-        },
         {
           "date": "2026-10-22",
           "close": 763.96
@@ -2396,16 +2350,20 @@
         {
           "date": "2026-12-02",
           "close": 738.86
+        },
+        {
+          "date": "2026-12-03",
+          "close": 739.18
         }
       ],
-      "referenceClose": 738.86,
+      "referenceClose": 739.18,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usSPY.AM,day,,,120,qfq",
-      "fetchedAt": "2026-12-03T13:03:50.039Z",
+      "fetchedAt": "2026-12-04T11:24:30.534Z",
       "dependencies": [
         {
           "market": "US",
-          "quoteDate": "2026-12-02",
+          "quoteDate": "2026-12-03",
           "ok": true
         }
       ],
@@ -2413,9 +2371,9 @@
       "plan": null,
       "score": 25,
       "reasons": [
-        "20日涨幅 -2.05%，相对基准 +0.00 个百分点",
-        "收盘 738.86 / MA20 735.71 / MA60 756.29",
-        "完整日成交量 / 前20日均量 0.54倍"
+        "20日涨幅 -3.60%，相对基准 +0.00 个百分点",
+        "收盘 739.18 / MA20 734.33 / MA60 755.93",
+        "完整日成交量 / 前20日均量 0.58倍"
       ],
       "blockers": [
         "标的尚未形成收盘价 > MA20 > MA60",
@@ -2428,14 +2386,14 @@
         "kind": "fund",
         "status": "unavailable",
         "label": "底层长期估值未覆盖",
-        "checkedAt": "2026-12-03T13:03:50.353Z",
+        "checkedAt": "2026-12-04T11:24:30.807Z",
         "metrics": [],
         "reason": "ETF长期价值取决于底层盈利、增长与现金流；净值折价只描述交易价格偏离，不能证明底层资产便宜。"
       },
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-03T13:03:55.844Z",
+        "checkedAt": "2026-12-04T11:24:33.580Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     },
@@ -2452,23 +2410,19 @@
       "decimals": 2,
       "currency": "USD",
       "ok": true,
-      "quoteDate": "2026-12-02",
-      "price": 666.26,
-      "changePct": -0.5596931389083792,
-      "return5d": 4.413101394765695,
-      "return20d": -2.77550782162036,
-      "ma20": 660.3910000000001,
-      "ma60": 704.1753333333332,
-      "atr": 19.098522158055196,
+      "quoteDate": "2026-12-03",
+      "price": 672.16,
+      "changePct": 0.885540179509503,
+      "return5d": 6.030634297162152,
+      "return20d": -2.8600332393959205,
+      "ma20": 659.4015,
+      "ma60": 703.4515000000002,
+      "atr": 18.59487261002373,
       "high20": 701.45,
       "low10": 606.23,
-      "volumeRatio": 0.6116614923207849,
+      "volumeRatio": 0.644636616923471,
       "bars": 120,
       "sparkline": [
-        {
-          "date": "2026-10-21",
-          "close": 725.2
-        },
         {
           "date": "2026-10-22",
           "close": 704.47
@@ -2584,47 +2538,50 @@
         {
           "date": "2026-12-02",
           "close": 666.26
+        },
+        {
+          "date": "2026-12-03",
+          "close": 672.16
         }
       ],
-      "referenceClose": 666.26,
+      "referenceClose": 672.16,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usQQQ.OQ,day,,,120,qfq",
-      "fetchedAt": "2026-12-03T13:03:50.036Z",
+      "fetchedAt": "2026-12-04T11:24:30.511Z",
       "dependencies": [
         {
           "market": "US",
-          "quoteDate": "2026-12-02",
+          "quoteDate": "2026-12-03",
           "ok": true
         }
       ],
       "status": "avoid",
       "plan": null,
-      "score": 10,
+      "score": 25,
       "reasons": [
-        "20日涨幅 -2.78%，相对基准 -0.72 个百分点",
-        "收盘 666.26 / MA20 660.39 / MA60 704.18",
-        "完整日成交量 / 前20日均量 0.61倍"
+        "20日涨幅 -2.86%，相对基准 +0.74 个百分点",
+        "收盘 672.16 / MA20 659.40 / MA60 703.45",
+        "完整日成交量 / 前20日均量 0.64倍"
       ],
       "blockers": [
         "标的尚未形成收盘价 > MA20 > MA60",
         "市场基准趋势未确认",
-        "20日表现落后于基准",
         "成交量尚未达到前20日均量的1.2倍",
         "尚未收盘突破前20日高点"
       ],
-      "relativeStrength": -0.7220843444545877,
+      "relativeStrength": 0.743206154978171,
       "valuation": {
         "kind": "fund",
         "status": "unavailable",
         "label": "底层长期估值未覆盖",
-        "checkedAt": "2026-12-03T13:03:50.353Z",
+        "checkedAt": "2026-12-04T11:24:30.807Z",
         "metrics": [],
         "reason": "ETF长期价值取决于底层盈利、增长与现金流；净值折价只描述交易价格偏离，不能证明底层资产便宜。"
       },
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-03T13:03:55.844Z",
+        "checkedAt": "2026-12-04T11:24:33.580Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     },
@@ -2641,23 +2598,19 @@
       "decimals": 2,
       "currency": "USD",
       "ok": true,
-      "quoteDate": "2026-12-02",
-      "price": 141.16,
-      "changePct": -2.554190252657751,
-      "return5d": 9.749650132172283,
-      "return20d": -8.917279648986964,
-      "ma20": 140.6145,
-      "ma60": 164.74816666666663,
-      "atr": 9.10234376449881,
+      "quoteDate": "2026-12-03",
+      "price": 147.3,
+      "changePct": 4.349674128648351,
+      "return5d": 15.096108766994853,
+      "return20d": -1.8784972022382052,
+      "ma20": 140.4735,
+      "ma60": 164.24999999999997,
+      "atr": 8.972926207216691,
       "high20": 158.58,
       "low10": 118.18,
-      "volumeRatio": 0.6985226390472273,
+      "volumeRatio": 0.7605790160827384,
       "bars": 120,
       "sparkline": [
-        {
-          "date": "2026-10-21",
-          "close": 170.1
-        },
         {
           "date": "2026-10-22",
           "close": 158.55
@@ -2773,68 +2726,71 @@
         {
           "date": "2026-12-02",
           "close": 141.16
+        },
+        {
+          "date": "2026-12-03",
+          "close": 147.3
         }
       ],
-      "referenceClose": 141.16,
+      "referenceClose": 147.3,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usSOXX.OQ,day,,,120,qfq",
-      "fetchedAt": "2026-12-03T13:03:50.069Z",
+      "fetchedAt": "2026-12-04T11:24:30.580Z",
       "dependencies": [
         {
           "market": "US",
-          "quoteDate": "2026-12-02",
+          "quoteDate": "2026-12-03",
           "ok": true
         }
       ],
       "status": "avoid",
       "plan": null,
-      "score": 10,
+      "score": 25,
       "reasons": [
-        "20日涨幅 -8.92%，相对基准 -6.86 个百分点",
-        "收盘 141.16 / MA20 140.61 / MA60 164.75",
-        "完整日成交量 / 前20日均量 0.70倍"
+        "20日涨幅 -1.88%，相对基准 +1.72 个百分点",
+        "收盘 147.30 / MA20 140.47 / MA60 164.25",
+        "完整日成交量 / 前20日均量 0.76倍"
       ],
       "blockers": [
         "标的尚未形成收盘价 > MA20 > MA60",
         "市场基准趋势未确认",
-        "20日表现落后于基准",
         "成交量尚未达到前20日均量的1.2倍",
         "尚未收盘突破前20日高点"
       ],
-      "relativeStrength": -6.863856171821192,
+      "relativeStrength": 1.7247421921358863,
       "valuation": {
         "kind": "fund",
         "status": "ok",
         "label": "底层估值倍数参考",
-        "checkedAt": "2026-12-03T13:03:50.353Z",
+        "checkedAt": "2026-12-04T11:24:30.807Z",
         "metrics": [
           {
             "name": "P/B Ratio",
-            "value": 7.91671,
-            "date": "2026-12-01"
+            "value": 8.30753,
+            "date": "2026-12-02"
           },
           {
             "name": "P/E Ratio",
-            "value": 33.6426,
-            "date": "2026-12-01"
+            "value": 34.95898,
+            "date": "2026-12-02"
           },
           {
             "name": "NAV as of",
-            "value": 141.09,
-            "date": "2026-12-02"
+            "value": 147.29,
+            "date": "2026-12-03"
           }
         ],
         "reason": "ETF长期价值取决于底层盈利、增长与现金流；净值折价只描述交易价格偏离，不能证明底层资产便宜。 发行人P/E排除负盈利成份股，不能直接反推全组合可分配盈利。",
         "source": "iShares发行人",
         "sourceUrl": "https://www.ishares.com/us/products/239705/ishares-phlx-semiconductor-etf",
-        "navPremium": 0.049613721737884475,
-        "expiresAt": "2026-12-08T00:00:00.000Z",
+        "navPremium": 0.006789327177680882,
+        "expiresAt": "2026-12-09T00:00:00.000Z",
         "rateShock": null
       },
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-03T13:03:55.844Z",
+        "checkedAt": "2026-12-04T11:24:33.580Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     },
@@ -2851,23 +2807,19 @@
       "decimals": 2,
       "currency": "USD",
       "ok": true,
-      "quoteDate": "2026-12-02",
-      "price": 151.72,
-      "changePct": -3.004730852832116,
-      "return5d": -2.1981563849674424,
-      "return20d": -26.477999612327974,
-      "ma20": 161.45,
-      "ma60": 201.20233333333323,
-      "atr": 11.720718352021917,
-      "high20": 208.81,
+      "quoteDate": "2026-12-03",
+      "price": 150.57,
+      "changePct": -0.7579752175059351,
+      "return5d": 1.013014893331543,
+      "return20d": -24.64341124067865,
+      "ma20": 158.988,
+      "ma60": 199.9939999999999,
+      "atr": 11.32848899864263,
+      "high20": 206.46,
       "low10": 124.3,
-      "volumeRatio": 0.5612706412664787,
+      "volumeRatio": 0.7108064127701432,
       "bars": 120,
       "sparkline": [
-        {
-          "date": "2026-10-21",
-          "close": 221.61
-        },
         {
           "date": "2026-10-22",
           "close": 211.87
@@ -2983,16 +2935,20 @@
         {
           "date": "2026-12-02",
           "close": 151.72
+        },
+        {
+          "date": "2026-12-03",
+          "close": 150.57
         }
       ],
-      "referenceClose": 151.72,
+      "referenceClose": 150.57,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usNVDA.OQ,day,,,120,qfq",
-      "fetchedAt": "2026-12-03T13:03:50.070Z",
+      "fetchedAt": "2026-12-04T11:24:30.640Z",
       "dependencies": [
         {
           "market": "US",
-          "quoteDate": "2026-12-02",
+          "quoteDate": "2026-12-03",
           "ok": true
         }
       ],
@@ -3000,9 +2956,9 @@
       "plan": null,
       "score": 10,
       "reasons": [
-        "20日涨幅 -26.48%，相对基准 -24.42 个百分点",
-        "收盘 151.72 / MA20 161.45 / MA60 201.20",
-        "完整日成交量 / 前20日均量 0.56倍"
+        "20日涨幅 -24.64%，相对基准 -21.04 个百分点",
+        "收盘 150.57 / MA20 158.99 / MA60 199.99",
+        "完整日成交量 / 前20日均量 0.71倍"
       ],
       "blockers": [
         "标的尚未形成收盘价 > MA20 > MA60",
@@ -3011,12 +2967,12 @@
         "成交量尚未达到前20日均量的1.2倍",
         "尚未收盘突破前20日高点"
       ],
-      "relativeStrength": -24.4245761351622,
+      "relativeStrength": -21.040171846304556,
       "valuation": {
         "kind": "earnings",
         "status": "ok",
         "label": "安全边际有限",
-        "checkedAt": "2026-12-03T13:03:55.490Z",
+        "checkedAt": "2026-12-04T11:24:31.893Z",
         "input": {
           "reportDate": "2026-10-25",
           "publishedAt": "2026-11-17",
@@ -3055,8 +3011,8 @@
             }
           ],
           "basis": "最近四个连续单季GAAP摊薄EPS相加；不用累计季报重复加总。基准盈利取TTM和最新年报较低值，拆股或大幅股本变化会暂停。",
-          "referencePrice": 151.72,
-          "priceDate": "2026-12-02",
+          "referencePrice": 150.57,
+          "priceDate": "2026-12-03",
           "source": "东方财富财报汇总 / 腾讯未复权收盘",
           "sourceUrl": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_USF10_FN_GMAININDICATOR&columns=ALL&filter=%28SECUCODE%3D%22NVDA.O%22%29&pageSize=20&sortColumns=REPORT_DATE&sortTypes=-1",
           "priceSourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usNVDA.OQ,day,,,120,qfq"
@@ -3118,12 +3074,12 @@
             "value": 334.2606
           }
         ],
-        "margin": 3.1076,
-        "upside": 3.2073,
+        "margin": 3.842,
+        "upside": 3.9956,
         "state": "fair",
         "safetyPrice": 125.2689,
-        "pe": 16.2965,
-        "impliedGrowth": 14.2762,
+        "pe": 16.1729,
+        "impliedGrowth": 14.1024,
         "qualityFlags": [
           "未完成现金流交叉验证"
         ],
@@ -3133,7 +3089,7 @@
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-03T13:03:55.844Z",
+        "checkedAt": "2026-12-04T11:24:33.580Z",
         "reason": "未接入可核验日期、财年及GAAP口径的美股机构预测；仅保留模型反推的盈利要求，不伪造一致预期。"
       }
     },
@@ -3150,23 +3106,19 @@
       "decimals": 2,
       "currency": "USD",
       "ok": true,
-      "quoteDate": "2026-12-02",
-      "price": 476.54,
-      "changePct": 0.22714844571574133,
-      "return5d": -3.948561868865008,
-      "return20d": -8.3576923076923,
-      "ma20": 509.18050000000005,
-      "ma60": 513.8638333333333,
-      "atr": 15.559430986941303,
+      "quoteDate": "2026-12-03",
+      "price": 467.11,
+      "changePct": -1.9788475259159832,
+      "return5d": -4.657808258322616,
+      "return20d": -15.796589393229254,
+      "ma20": 504.7990000000001,
+      "ma60": 513.4703333333333,
+      "atr": 15.235963799943002,
       "high20": 558.09,
-      "low10": 468.07,
-      "volumeRatio": 0.7780468448326286,
+      "low10": 465.51,
+      "volumeRatio": 0.6874955252597715,
       "bars": 120,
       "sparkline": [
-        {
-          "date": "2026-10-21",
-          "close": 531.94
-        },
         {
           "date": "2026-10-22",
           "close": 520.09
@@ -3282,16 +3234,20 @@
         {
           "date": "2026-12-02",
           "close": 476.54
+        },
+        {
+          "date": "2026-12-03",
+          "close": 467.11
         }
       ],
-      "referenceClose": 476.54,
+      "referenceClose": 467.11,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usMSFT.OQ,day,,,120,qfq",
-      "fetchedAt": "2026-12-03T13:03:50.348Z",
+      "fetchedAt": "2026-12-04T11:24:30.624Z",
       "dependencies": [
         {
           "market": "US",
-          "quoteDate": "2026-12-02",
+          "quoteDate": "2026-12-03",
           "ok": true
         }
       ],
@@ -3299,9 +3255,9 @@
       "plan": null,
       "score": 10,
       "reasons": [
-        "20日涨幅 -8.36%，相对基准 -6.30 个百分点",
-        "收盘 476.54 / MA20 509.18 / MA60 513.86",
-        "完整日成交量 / 前20日均量 0.78倍"
+        "20日涨幅 -15.80%，相对基准 -12.19 个百分点",
+        "收盘 467.11 / MA20 504.80 / MA60 513.47",
+        "完整日成交量 / 前20日均量 0.69倍"
       ],
       "blockers": [
         "标的尚未形成收盘价 > MA20 > MA60",
@@ -3310,12 +3266,12 @@
         "成交量尚未达到前20日均量的1.2倍",
         "尚未收盘突破前20日高点"
       ],
-      "relativeStrength": -6.304268830526528,
+      "relativeStrength": -12.193349998855163,
       "valuation": {
         "kind": "earnings",
         "status": "ok",
         "label": "安全边际有限",
-        "checkedAt": "2026-12-03T13:03:55.618Z",
+        "checkedAt": "2026-12-04T11:24:31.894Z",
         "input": {
           "reportDate": "2026-09-30",
           "publishedAt": "2026-10-28",
@@ -3354,8 +3310,8 @@
             }
           ],
           "basis": "最近四个连续单季GAAP摊薄EPS相加；不用累计季报重复加总。基准盈利取TTM和最新年报较低值，拆股或大幅股本变化会暂停。",
-          "referencePrice": 476.54,
-          "priceDate": "2026-12-02",
+          "referencePrice": 467.11,
+          "priceDate": "2026-12-03",
           "source": "东方财富财报汇总 / 腾讯未复权收盘",
           "sourceUrl": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_USF10_FN_GMAININDICATOR&columns=ALL&filter=%28SECUCODE%3D%22MSFT.O%22%29&pageSize=20&sortColumns=REPORT_DATE&sortTypes=-1",
           "priceSourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usMSFT.OQ,day,,,120,qfq"
@@ -3417,12 +3373,12 @@
             "value": 833.1071
           }
         ],
-        "margin": 0.1948,
-        "upside": 0.1952,
+        "margin": 2.1698,
+        "upside": 2.2179,
         "state": "fair",
         "safetyPrice": 381.976,
-        "pe": 24.8716,
-        "impliedGrowth": 9.9571,
+        "pe": 24.3794,
+        "impliedGrowth": 9.5185,
         "qualityFlags": [
           "未完成现金流交叉验证"
         ],
@@ -3432,7 +3388,7 @@
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-03T13:03:55.844Z",
+        "checkedAt": "2026-12-04T11:24:33.580Z",
         "reason": "未接入可核验日期、财年及GAAP口径的美股机构预测；仅保留模型反推的盈利要求，不伪造一致预期。"
       }
     },
@@ -3449,23 +3405,19 @@
       "decimals": 2,
       "currency": "USD",
       "ok": true,
-      "quoteDate": "2026-12-02",
-      "price": 335.41,
-      "changePct": 1.4487931764563644,
-      "return5d": 3.060377938239367,
-      "return20d": -6.638646105884305,
-      "ma20": 348.4024999999999,
-      "ma60": 371.03266666666667,
-      "atr": 7.709080893608264,
+      "quoteDate": "2026-12-03",
+      "price": 342.82,
+      "changePct": 2.2092364568736755,
+      "return5d": 4.693846388761647,
+      "return20d": -7.965314505087385,
+      "ma20": 346.9189999999999,
+      "ma60": 370.02383333333336,
+      "atr": 7.87895279020214,
       "high20": 380.18,
       "low10": 313.96,
-      "volumeRatio": 0.7344544196829291,
+      "volumeRatio": 1.320729942039082,
       "bars": 120,
       "sparkline": [
-        {
-          "date": "2026-10-21",
-          "close": 378.95
-        },
         {
           "date": "2026-10-22",
           "close": 369
@@ -3581,35 +3533,38 @@
         {
           "date": "2026-12-02",
           "close": 335.41
+        },
+        {
+          "date": "2026-12-03",
+          "close": 342.82
         }
       ],
-      "referenceClose": 335.41,
+      "referenceClose": 342.82,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usGLD.AM,day,,,120,qfq",
-      "fetchedAt": "2026-12-03T13:03:50.276Z",
+      "fetchedAt": "2026-12-04T11:24:30.627Z",
       "dependencies": [
         {
           "market": "US",
-          "quoteDate": "2026-12-02",
+          "quoteDate": "2026-12-03",
           "ok": true
         }
       ],
       "status": "avoid",
       "plan": null,
-      "score": 10,
+      "score": 25,
       "reasons": [
-        "20日涨幅 -6.64%，相对基准 -4.59 个百分点",
-        "收盘 335.41 / MA20 348.40 / MA60 371.03",
-        "完整日成交量 / 前20日均量 0.73倍"
+        "20日涨幅 -7.97%，相对基准 -4.36 个百分点",
+        "收盘 342.82 / MA20 346.92 / MA60 370.02",
+        "完整日成交量 / 前20日均量 1.32倍"
       ],
       "blockers": [
         "标的尚未形成收盘价 > MA20 > MA60",
         "市场基准趋势未确认",
         "20日表现落后于基准",
-        "成交量尚未达到前20日均量的1.2倍",
         "尚未收盘突破前20日高点"
       ],
-      "relativeStrength": -4.585222628718533,
+      "relativeStrength": -4.362075110713294,
       "valuation": {
         "kind": "noncash",
         "status": "not_applicable",
@@ -3619,7 +3574,7 @@
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-03T13:03:55.844Z",
+        "checkedAt": "2026-12-04T11:24:33.580Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     },
@@ -3636,23 +3591,19 @@
       "decimals": 2,
       "currency": "USD",
       "ok": true,
-      "quoteDate": "2026-12-02",
-      "price": 79.8,
-      "changePct": -0.10015022533800266,
-      "return5d": -1.67570231641202,
-      "return20d": -1.2253991830672217,
-      "ma20": 80.57199999999999,
-      "ma60": 79.64116666666665,
-      "atr": 0.8071526341698948,
+      "quoteDate": "2026-12-03",
+      "price": 79.87,
+      "changePct": 0.08771929824562541,
+      "return5d": -2.490538395800257,
+      "return20d": -1.9157558639322114,
+      "ma20": 80.494,
+      "ma60": 79.62666666666668,
+      "atr": 0.783075350938946,
       "high20": 82.48,
       "low10": 79.49,
-      "volumeRatio": 0.7070797638874556,
+      "volumeRatio": 0.5979788145145031,
       "bars": 120,
       "sparkline": [
-        {
-          "date": "2026-10-21",
-          "close": 79.58
-        },
         {
           "date": "2026-10-22",
           "close": 81.07
@@ -3768,16 +3719,20 @@
         {
           "date": "2026-12-02",
           "close": 79.8
+        },
+        {
+          "date": "2026-12-03",
+          "close": 79.87
         }
       ],
-      "referenceClose": 79.8,
+      "referenceClose": 79.87,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usTLT.OQ,day,,,120,qfq",
-      "fetchedAt": "2026-12-03T13:03:50.224Z",
+      "fetchedAt": "2026-12-04T11:24:30.803Z",
       "dependencies": [
         {
           "market": "US",
-          "quoteDate": "2026-12-02",
+          "quoteDate": "2026-12-03",
           "ok": true
         }
       ],
@@ -3785,9 +3740,9 @@
       "plan": null,
       "score": 25,
       "reasons": [
-        "20日涨幅 -1.23%，相对基准 +0.83 个百分点",
-        "收盘 79.80 / MA20 80.57 / MA60 79.64",
-        "完整日成交量 / 前20日均量 0.71倍"
+        "20日涨幅 -1.92%，相对基准 +1.69 个百分点",
+        "收盘 79.87 / MA20 80.49 / MA60 79.63",
+        "完整日成交量 / 前20日均量 0.60倍"
       ],
       "blockers": [
         "标的尚未形成收盘价 > MA20 > MA60",
@@ -3795,38 +3750,38 @@
         "成交量尚未达到前20日均量的1.2倍",
         "尚未收盘突破前20日高点"
       ],
-      "relativeStrength": 0.8280242940985505,
+      "relativeStrength": 1.68748353044188,
       "valuation": {
         "kind": "bond",
         "status": "ok",
         "label": "收益率 / 久期参考",
-        "checkedAt": "2026-12-03T13:03:50.354Z",
+        "checkedAt": "2026-12-04T11:24:30.808Z",
         "metrics": [
           {
             "name": "Effective Duration",
-            "value": 14.87994,
-            "date": "2026-12-01"
+            "value": 14.87032,
+            "date": "2026-12-02"
           },
           {
             "name": "30 Day SEC Yield",
-            "value": 5.3751,
-            "date": "2026-12-01"
+            "value": 5.3933,
+            "date": "2026-12-02"
           },
           {
             "name": "NAV as of",
-            "value": 79.76,
-            "date": "2026-12-02"
+            "value": 79.85,
+            "date": "2026-12-03"
           }
         ],
         "reason": "债券价值来自票息和本金折现；久期仅估算收益率平行移动的价格敏感度，不含凸性、票息或总回报。滚动债券ETF没有到期兑付面值。",
         "source": "iShares发行人",
         "sourceUrl": "https://www.ishares.com/us/products/239454/ishares-20-year-treasury-bond-etf",
-        "navPremium": 0.05015045135405849,
-        "expiresAt": "2026-12-08T00:00:00.000Z",
+        "navPremium": 0.0250469630557415,
+        "expiresAt": "2026-12-09T00:00:00.000Z",
         "rateShock": [
           {
             "rateChange": -1,
-            "priceChangePct": 14.87994
+            "priceChangePct": 14.87032
           },
           {
             "rateChange": 0,
@@ -3834,14 +3789,14 @@
           },
           {
             "rateChange": 1,
-            "priceChangePct": -14.87994
+            "priceChangePct": -14.87032
           }
         ]
       },
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-03T13:03:55.844Z",
+        "checkedAt": "2026-12-04T11:24:33.580Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     },
@@ -3858,23 +3813,19 @@
       "decimals": 2,
       "currency": "USDT",
       "ok": true,
-      "quoteDate": "2026-12-02",
-      "price": 58934.83,
-      "changePct": -1.2756062685270964,
-      "return5d": -1.6492304303348693,
-      "return20d": -17.52752588860901,
-      "ma20": 61641.503500000006,
-      "ma60": 73963.20999999999,
-      "atr": 2760.2828426034935,
-      "high20": 74217.49,
-      "low10": 57300.38,
-      "volumeRatio": 0.7549732125498928,
+      "quoteDate": "2026-12-03",
+      "price": 52853.16,
+      "changePct": -10.319313723310986,
+      "return5d": -10.981662813646654,
+      "return20d": -22.632022718622824,
+      "ma20": 60868.4615,
+      "ma60": 73401.92933333333,
+      "atr": 3190.620075958687,
+      "high20": 71514.01,
+      "low10": 50855,
+      "volumeRatio": 5.164628816881406,
       "bars": 119,
       "sparkline": [
-        {
-          "date": "2026-11-03",
-          "close": 77453.86
-        },
         {
           "date": "2026-11-04",
           "close": 80504.01
@@ -3990,30 +3941,33 @@
         {
           "date": "2026-12-02",
           "close": 58934.83
+        },
+        {
+          "date": "2026-12-03",
+          "close": 52853.16
         }
       ],
       "source": "Binance 公共现货日线",
       "sourceUrl": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=120",
-      "fetchedAt": "2026-12-03T13:03:50.349Z",
+      "fetchedAt": "2026-12-04T11:24:30.465Z",
       "dependencies": [
         {
           "market": "CRYPTO",
-          "quoteDate": "2026-12-02",
+          "quoteDate": "2026-12-03",
           "ok": true
         }
       ],
       "status": "avoid",
       "plan": null,
-      "score": 25,
+      "score": 40,
       "reasons": [
-        "20日涨幅 -17.53%，相对基准 +0.00 个百分点",
-        "收盘 58934.83 / MA20 61641.50 / MA60 73963.21",
-        "完整日成交量 / 前20日均量 0.75倍"
+        "20日涨幅 -22.63%，相对基准 +0.00 个百分点",
+        "收盘 52853.16 / MA20 60868.46 / MA60 73401.93",
+        "完整日成交量 / 前20日均量 5.16倍"
       ],
       "blockers": [
         "标的尚未形成收盘价 > MA20 > MA60",
         "市场基准趋势未确认",
-        "成交量尚未达到前20日均量的1.2倍",
         "尚未收盘突破前20日高点"
       ],
       "relativeStrength": 0,
@@ -4026,7 +3980,7 @@
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-03T13:03:55.844Z",
+        "checkedAt": "2026-12-04T11:24:33.580Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     }
@@ -4041,10 +3995,10 @@
       "meaning": "股票估值的折现率参考。上行会提高高估值资产的回报门槛。",
       "exposure": "QQQ / MSFT / NVDA / TLT",
       "ok": true,
-      "value": 5.06,
-      "change5obsBp": 13.999999999999968,
-      "quoteDate": "2026-12-01",
-      "expiresAt": "2026-12-08T00:00:00.000Z",
+      "value": 5.07,
+      "change5obsBp": 16.000000000000014,
+      "quoteDate": "2026-12-02",
+      "expiresAt": "2026-12-09T00:00:00.000Z",
       "source": "FRED DGS10",
       "sourceUrl": "https://fred.stlouisfed.org/series/DGS10"
     },
@@ -4057,10 +4011,10 @@
       "meaning": "扣除市场通胀定价后的利率。上行通常提高持有黄金等无息资产的机会成本。",
       "exposure": "GLD / BTC",
       "ok": true,
-      "value": 2.88,
-      "change5obsBp": 8.999999999999986,
-      "quoteDate": "2026-12-01",
-      "expiresAt": "2026-12-08T00:00:00.000Z",
+      "value": 2.91,
+      "change5obsBp": 12.00000000000001,
+      "quoteDate": "2026-12-02",
+      "expiresAt": "2026-12-09T00:00:00.000Z",
       "source": "FRED DFII10",
       "sourceUrl": "https://fred.stlouisfed.org/series/DFII10"
     },
@@ -4073,10 +4027,10 @@
       "meaning": "名义债与通胀保值债的收益率差，含风险和流动性溢价，不等于CPI预测。",
       "exposure": "GLD / TLT / 资源股",
       "ok": true,
-      "value": 2.16,
-      "change5obsBp": 4.0000000000000036,
-      "quoteDate": "2026-12-02",
-      "expiresAt": "2026-12-09T00:00:00.000Z",
+      "value": 2.13,
+      "change5obsBp": 0.9999999999999787,
+      "quoteDate": "2026-12-03",
+      "expiresAt": "2026-12-10T00:00:00.000Z",
       "source": "FRED T10YIE",
       "sourceUrl": "https://fred.stlouisfed.org/series/T10YIE"
     },
@@ -4089,10 +4043,10 @@
       "meaning": "企业融资压力的价格信号。持续走阔时，需要复核风险资产的新增敞口。",
       "exposure": "SPY / QQQ / BTC",
       "ok": true,
-      "value": 3.51,
-      "change5obsBp": -21.000000000000043,
-      "quoteDate": "2026-12-01",
-      "expiresAt": "2026-12-08T00:00:00.000Z",
+      "value": 3.48,
+      "change5obsBp": -29.000000000000004,
+      "quoteDate": "2026-12-02",
+      "expiresAt": "2026-12-09T00:00:00.000Z",
       "source": "FRED BAMLH0A0HYM2",
       "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     },
@@ -4105,15 +4059,15 @@
       "exposure": "SPY / QQQ",
       "source": "Cboe",
       "sourceUrl": "https://www.cboe.com/tradable_products/vix/",
-      "date": "2026-12-02",
-      "value": 18.38,
-      "quoteDate": "2026-12-02",
+      "date": "2026-12-03",
+      "value": 18.46,
+      "quoteDate": "2026-12-03",
       "ok": true,
-      "expiresAt": "2026-12-07T00:00:00.000Z"
+      "expiresAt": "2026-12-08T00:00:00.000Z"
     }
   ],
   "disclosures": {
-    "checkedAt": "2026-12-03T13:03:57.923Z",
+    "checkedAt": "2026-12-04T11:24:31.516Z",
     "failedQueries": 0,
     "items": []
   },
