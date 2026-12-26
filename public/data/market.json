@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-26T02:43:24.023Z",
-  "expiresAt": "2026-12-26T16:43:24.023Z",
+  "generatedAt": "2026-12-26T16:45:05.228Z",
+  "expiresAt": "2026-12-27T06:45:05.228Z",
   "schedule": "每日07:00 / 19:00；A股工作日15:50收盘补采（北京时间）",
   "strategy": "顺势突破 + 独立长期价值情景 + 有日期的研报样本与价格盈利门槛。研报不是全市场一致预期，模型假设不是市场共识；未经回测，评分不是胜率。",
   "markets": [
@@ -183,7 +183,7 @@
       "referenceClose": null,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510300,day,,,120,qfq",
-      "fetchedAt": "2026-12-26T02:43:21.911Z",
+      "fetchedAt": "2026-12-26T16:44:58.239Z",
       "dependencies": [
         {
           "market": "CN",
@@ -211,7 +211,7 @@
         "kind": "fund",
         "status": "ok",
         "label": "净值偏离参考，非长期价值",
-        "checkedAt": "2026-12-26T02:43:21.928Z",
+        "checkedAt": "2026-12-26T16:44:59.336Z",
         "metrics": [
           {
             "name": "NAV as of",
@@ -228,7 +228,7 @@
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-26T02:43:24.023Z",
+        "checkedAt": "2026-12-26T16:45:05.228Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     },
@@ -382,7 +382,7 @@
       "referenceClose": null,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159915,day,,,120,qfq",
-      "fetchedAt": "2026-12-26T02:43:21.883Z",
+      "fetchedAt": "2026-12-26T16:44:58.241Z",
       "dependencies": [
         {
           "market": "CN",
@@ -410,7 +410,7 @@
         "kind": "fund",
         "status": "ok",
         "label": "净值偏离参考，非长期价值",
-        "checkedAt": "2026-12-26T02:43:21.929Z",
+        "checkedAt": "2026-12-26T16:44:59.337Z",
         "metrics": [
           {
             "name": "NAV as of",
@@ -427,7 +427,7 @@
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-26T02:43:24.023Z",
+        "checkedAt": "2026-12-26T16:45:05.228Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     },
@@ -581,7 +581,7 @@
       "referenceClose": null,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512480,day,,,120,qfq",
-      "fetchedAt": "2026-12-26T02:43:21.912Z",
+      "fetchedAt": "2026-12-26T16:44:58.261Z",
       "dependencies": [
         {
           "market": "CN",
@@ -609,7 +609,7 @@
         "kind": "fund",
         "status": "ok",
         "label": "净值偏离参考，非长期价值",
-        "checkedAt": "2026-12-26T02:43:21.930Z",
+        "checkedAt": "2026-12-26T16:44:59.337Z",
         "metrics": [
           {
             "name": "NAV as of",
@@ -626,7 +626,7 @@
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-26T02:43:24.023Z",
+        "checkedAt": "2026-12-26T16:45:05.228Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     },
@@ -780,7 +780,7 @@
       "referenceClose": null,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510880,day,,,120,qfq",
-      "fetchedAt": "2026-12-26T02:43:21.897Z",
+      "fetchedAt": "2026-12-26T16:44:58.259Z",
       "dependencies": [
         {
           "market": "CN",
@@ -807,7 +807,7 @@
         "kind": "fund",
         "status": "ok",
         "label": "净值偏离参考，非长期价值",
-        "checkedAt": "2026-12-26T02:43:21.930Z",
+        "checkedAt": "2026-12-26T16:44:59.337Z",
         "metrics": [
           {
             "name": "NAV as of",
@@ -824,7 +824,7 @@
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-26T02:43:24.023Z",
+        "checkedAt": "2026-12-26T16:45:05.228Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     },
@@ -978,7 +978,7 @@
       "referenceClose": null,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601899,day,,,120,qfq",
-      "fetchedAt": "2026-12-26T02:43:21.906Z",
+      "fetchedAt": "2026-12-26T16:44:58.408Z",
       "dependencies": [
         {
           "market": "CN",
@@ -1005,7 +1005,7 @@
         "kind": "earnings",
         "status": "unavailable",
         "label": "价值数据不足",
-        "checkedAt": "2026-12-26T02:43:23.564Z",
+        "checkedAt": "2026-12-26T16:45:03.678Z",
         "input": {
           "reportDate": "2026-09-30",
           "publishedAt": "2026-10-24",
@@ -1075,7 +1075,7 @@
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-26T02:43:24.023Z",
+        "checkedAt": "2026-12-26T16:45:05.228Z",
         "reason": "最新财报后45日窗口内无有效预测样本"
       }
     },
@@ -1229,7 +1229,7 @@
       "referenceClose": null,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600900,day,,,120,qfq",
-      "fetchedAt": "2026-12-26T02:43:21.882Z",
+      "fetchedAt": "2026-12-26T16:44:58.410Z",
       "dependencies": [
         {
           "market": "CN",
@@ -1255,7 +1255,7 @@
         "kind": "earnings",
         "status": "unavailable",
         "label": "价值数据不足",
-        "checkedAt": "2026-12-26T02:43:23.564Z",
+        "checkedAt": "2026-12-26T16:45:03.677Z",
         "input": {
           "reportDate": "2026-09-30",
           "publishedAt": "2026-10-31",
@@ -1325,7 +1325,7 @@
       "expectation": {
         "status": "ok",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-26T02:43:24.023Z",
+        "checkedAt": "2026-12-26T16:45:05.228Z",
         "expiresAt": "2027-02-05T16:00:00.000Z",
         "fiscalYear": 2027,
         "currency": "CNY",
@@ -1508,7 +1508,7 @@
       "referenceClose": null,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz300308,day,,,120,qfq",
-      "fetchedAt": "2026-12-26T02:43:21.916Z",
+      "fetchedAt": "2026-12-26T16:44:58.461Z",
       "dependencies": [
         {
           "market": "CN",
@@ -1536,7 +1536,7 @@
         "kind": "earnings",
         "status": "unavailable",
         "label": "价值数据不足",
-        "checkedAt": "2026-12-26T02:43:23.770Z",
+        "checkedAt": "2026-12-26T16:45:03.675Z",
         "input": {
           "reportDate": "2026-09-30",
           "publishedAt": "2026-10-30",
@@ -1606,7 +1606,7 @@
       "expectation": {
         "status": "ok",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-26T02:43:24.023Z",
+        "checkedAt": "2026-12-26T16:45:05.228Z",
         "expiresAt": "2027-01-03T16:00:00.000Z",
         "fiscalYear": 2027,
         "currency": "CNY",
@@ -1789,7 +1789,7 @@
       "referenceClose": null,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002384,day,,,120,qfq",
-      "fetchedAt": "2026-12-26T02:43:21.907Z",
+      "fetchedAt": "2026-12-26T16:44:58.458Z",
       "dependencies": [
         {
           "market": "CN",
@@ -1817,7 +1817,7 @@
         "kind": "earnings",
         "status": "unavailable",
         "label": "价值数据不足",
-        "checkedAt": "2026-12-26T02:43:23.762Z",
+        "checkedAt": "2026-12-26T16:45:03.854Z",
         "input": {
           "reportDate": "2026-09-30",
           "publishedAt": "2026-10-31",
@@ -1887,7 +1887,7 @@
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-26T02:43:24.023Z",
+        "checkedAt": "2026-12-26T16:45:05.228Z",
         "reason": "最新财报后45日窗口内无有效预测样本"
       }
     },
@@ -2041,7 +2041,7 @@
       "referenceClose": 740.23,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usSPY.AM,day,,,120,qfq",
-      "fetchedAt": "2026-12-26T02:43:21.914Z",
+      "fetchedAt": "2026-12-26T16:44:58.516Z",
       "dependencies": [
         {
           "market": "US",
@@ -2060,14 +2060,14 @@
         "kind": "fund",
         "status": "unavailable",
         "label": "底层长期估值未覆盖",
-        "checkedAt": "2026-12-26T02:43:21.932Z",
+        "checkedAt": "2026-12-26T16:44:59.340Z",
         "metrics": [],
         "reason": "ETF长期价值取决于底层盈利、增长与现金流；净值折价只描述交易价格偏离，不能证明底层资产便宜。"
       },
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-26T02:43:24.023Z",
+        "checkedAt": "2026-12-26T16:45:05.228Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     },
@@ -2221,7 +2221,7 @@
       "referenceClose": 680.84,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usQQQ.OQ,day,,,120,qfq",
-      "fetchedAt": "2026-12-26T02:43:21.920Z",
+      "fetchedAt": "2026-12-26T16:44:58.512Z",
       "dependencies": [
         {
           "market": "US",
@@ -2240,14 +2240,14 @@
         "kind": "fund",
         "status": "unavailable",
         "label": "底层长期估值未覆盖",
-        "checkedAt": "2026-12-26T02:43:21.932Z",
+        "checkedAt": "2026-12-26T16:44:59.340Z",
         "metrics": [],
         "reason": "ETF长期价值取决于底层盈利、增长与现金流；净值折价只描述交易价格偏离，不能证明底层资产便宜。"
       },
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-26T02:43:24.023Z",
+        "checkedAt": "2026-12-26T16:45:05.228Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     },
@@ -2401,7 +2401,7 @@
       "referenceClose": 141.76,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usSOXX.OQ,day,,,120,qfq",
-      "fetchedAt": "2026-12-26T02:43:21.896Z",
+      "fetchedAt": "2026-12-26T16:44:58.571Z",
       "dependencies": [
         {
           "market": "US",
@@ -2420,7 +2420,7 @@
         "kind": "fund",
         "status": "ok",
         "label": "底层估值倍数参考",
-        "checkedAt": "2026-12-26T02:43:21.932Z",
+        "checkedAt": "2026-12-26T16:44:59.340Z",
         "metrics": [
           {
             "name": "P/B Ratio",
@@ -2448,7 +2448,7 @@
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-26T02:43:24.023Z",
+        "checkedAt": "2026-12-26T16:45:05.228Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     },
@@ -2602,7 +2602,7 @@
       "referenceClose": 141.83,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usNVDA.OQ,day,,,120,qfq",
-      "fetchedAt": "2026-12-26T02:43:21.915Z",
+      "fetchedAt": "2026-12-26T16:44:58.564Z",
       "dependencies": [
         {
           "market": "US",
@@ -2621,7 +2621,7 @@
         "kind": "earnings",
         "status": "unavailable",
         "label": "价值数据不足",
-        "checkedAt": "2026-12-26T02:43:23.563Z",
+        "checkedAt": "2026-12-26T16:45:03.684Z",
         "input": {
           "reportDate": "2026-10-25",
           "publishedAt": "2026-12-09",
@@ -2697,7 +2697,7 @@
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-26T02:43:24.023Z",
+        "checkedAt": "2026-12-26T16:45:05.228Z",
         "reason": "未接入可核验日期、财年及GAAP口径的美股机构预测；仅保留模型反推的盈利要求，不伪造一致预期。"
       }
     },
@@ -2851,7 +2851,7 @@
       "referenceClose": 466.63,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usMSFT.OQ,day,,,120,qfq",
-      "fetchedAt": "2026-12-26T02:43:21.926Z",
+      "fetchedAt": "2026-12-26T16:44:59.215Z",
       "dependencies": [
         {
           "market": "US",
@@ -2870,7 +2870,7 @@
         "kind": "earnings",
         "status": "unavailable",
         "label": "价值数据不足",
-        "checkedAt": "2026-12-26T02:43:23.564Z",
+        "checkedAt": "2026-12-26T16:45:03.686Z",
         "input": {
           "reportDate": "2026-09-30",
           "publishedAt": "2026-10-28",
@@ -2946,7 +2946,7 @@
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-26T02:43:24.023Z",
+        "checkedAt": "2026-12-26T16:45:05.228Z",
         "reason": "未接入可核验日期、财年及GAAP口径的美股机构预测；仅保留模型反推的盈利要求，不伪造一致预期。"
       }
     },
@@ -3100,7 +3100,7 @@
       "referenceClose": 332.44,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usGLD.AM,day,,,120,qfq",
-      "fetchedAt": "2026-12-26T02:43:21.928Z",
+      "fetchedAt": "2026-12-26T16:44:59.224Z",
       "dependencies": [
         {
           "market": "US",
@@ -3124,7 +3124,7 @@
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-26T02:43:24.023Z",
+        "checkedAt": "2026-12-26T16:45:05.228Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     },
@@ -3278,7 +3278,7 @@
       "referenceClose": 79.67,
       "source": "腾讯财经前复权日线",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param=usTLT.OQ,day,,,120,qfq",
-      "fetchedAt": "2026-12-26T02:43:21.921Z",
+      "fetchedAt": "2026-12-26T16:44:59.259Z",
       "dependencies": [
         {
           "market": "US",
@@ -3297,7 +3297,7 @@
         "kind": "bond",
         "status": "ok",
         "label": "收益率 / 久期参考",
-        "checkedAt": "2026-12-26T02:43:21.933Z",
+        "checkedAt": "2026-12-26T16:44:59.342Z",
         "metrics": [
           {
             "name": "Effective Duration",
@@ -3338,7 +3338,7 @@
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-26T02:43:24.023Z",
+        "checkedAt": "2026-12-26T16:45:05.228Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     },
@@ -3491,7 +3491,7 @@
       ],
       "source": "Binance 公共现货日线",
       "sourceUrl": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=120",
-      "fetchedAt": "2026-12-26T02:43:21.590Z",
+      "fetchedAt": "2026-12-26T16:44:59.335Z",
       "dependencies": [
         {
           "market": "CRYPTO",
@@ -3523,7 +3523,7 @@
       "expectation": {
         "status": "unavailable",
         "kind": "broker_sample",
-        "checkedAt": "2026-12-26T02:43:24.023Z",
+        "checkedAt": "2026-12-26T16:45:05.228Z",
         "reason": "未接入该资产可核验的底层盈利或衍生品预期；不从现货涨跌反推方向预测。"
       }
     }
@@ -3595,7 +3595,7 @@
     }
   ],
   "disclosures": {
-    "checkedAt": "2026-12-26T02:43:22.803Z",
+    "checkedAt": "2026-12-26T16:45:02.004Z",
     "failedQueries": 0,
     "items": []
   },
